@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Информационная система кафедры</title>
+<link rel="icon" href="emblem.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@500;700&family=Onest:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#home"><img src="emblem.png" alt="Эмблема НИУ КЭУ" width="44" height="44"><span>Информационная система кафедры</span></a>
+<nav aria-label="Основное меню">
+<a href="#home">Главная</a><a href="#about">О кафедре</a><a href="#materials">Учебные материалы</a><a href="#schedule">Расписание</a><a href="#news">Новости</a><a href="#contacts">Контакты</a>
+</nav></div></header>
+
+<main>
+<div class="err" id="err" hidden>Не удалось загрузить data.json. Откройте сайт через GitHub Pages или локальный сервер (например, <code>python -m http.server</code>), а не двойным кликом по файлу.</div>
+
+<section class="page" id="home">
+<div class="hero"><div>
+<h1>Кафедра информационных технологий</h1>
+<p>Кафедра входит в состав НИУ КЭУ (Кыргызский экономический университет, основан в 1953 году). Мы готовим специалистов в области информационных систем, программирования и анализа данных. Фундаментальная теория сочетается с практикой на современных технологиях.</p>
+<div class="btns"><a class="btn" href="#schedule">Расписание занятий</a><a class="btn alt" href="#news">Новости кафедры</a></div>
+</div>
+<div class="emblem"><img src="emblem.png" alt="Эмблема НИУ КЭУ, 1953" width="300" height="300"></div></div>
+</section>
+
+<section class="page" id="about">
+<h2>О кафедре</h2>
+<p class="lead">Кафедра основана в 2005 году. Основные направления работы: преподавание, научные исследования и сотрудничество с IT-предприятиями региона. Сегодня на кафедре работают 8 преподавателей, 5 из них имеют учёную степень.</p>
+<h3 style="margin-top:1.6em">Преподаватели</h3>
+<div class="tg" id="teachers"></div>
+<h3 style="margin-top:1.8em">Дисциплины кафедры</h3>
+<div class="grid" id="areas"></div>
+<h3 style="margin-top:1.8em">Студенческие группы</h3>
+<p class="lead">Кафедра ведёт подготовку по двум направлениям: бакалавриат (4 курса) и магистратура (2 курса).</p>
+<div class="gm" id="groups"></div>
+<p class="note">Данные примерные: замените их в файле data.json.</p>
+</section>
+
+<section class="page" id="materials">
+<h2>Учебные материалы</h2>
+<div id="materials-root"></div>
+</section>
+
+<section class="page" id="schedule">
+<h2>Расписание занятий</h2>
+<div class="chips">
+<label>Курс: <select id="csel"><option value="all">Все курсы</option></select></label>
+<label>Группа: <select id="gsel"><option value="all">Все группы</option></select></label>
+<button class="btn alt" id="reset" type="button">Сбросить</button>
+</div>
+<p class="note" id="empty" hidden>По выбранным условиям занятий нет.</p>
+<div class="wrap"><table id="tt">
+<thead><tr><th>День</th><th>Время</th><th>Курс</th><th>Группа</th><th>Дисциплина</th><th>Тип</th><th>Ауд.</th><th>Преподаватель</th></tr></thead>
+<tbody></tbody></table></div>
+</section>
+
+<section class="page" id="news">
+<h2>Новости кафедры</h2>
+<div id="news-list"></div>
+</section>
+
+<section class="page" id="contacts">
+<h2>Контакты</h2>
+<div class="grid">
+<div class="card"><h3>Адрес</h3><p>г. Бишкек, ул. Университетская, 1, корпус 2, ауд. 301</p></div>
+<div class="card"><h3>Электронная почта</h3><p><a href="mailto:kafedra@university.edu">kafedra@university.edu</a></p></div>
+<div class="card"><h3>Телефон и часы работы</h3><p>+996 (312) 00-00-00<br>Пн–Пт, 9:00–17:00</p></div>
+</div>
+</section>
+</main>
+<footer>© 2026 Кафедра информационных технологий, НИУ КЭУ</footer>
+<script src="app.js"></script>
+</body>
+</html>
